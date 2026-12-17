@@ -1,0 +1,18 @@
+{
+  "fictional": true,
+  "title": "Listening to Place Names (fictional example project)",
+  "audience": "middle-school class (fictional)",
+  "goal": "learn how communities name and care for places (fictional example)",
+  "total_minutes": 240,
+  "session_minutes": 60,
+  "materials": [
+    "paper maps (blank)",
+    "colored pencils",
+    "audio recorder (only with permission)",
+    "notebooks"
+  ],
+  "community_partner": true,
+  "consent": "granted",
+  "attribution": true,
+  "review_by_community": true
+}
